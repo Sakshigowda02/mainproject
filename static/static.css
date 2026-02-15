@@ -1,0 +1,147 @@
+/* Pinterest Girly Design System */
+:root {
+    --blush: #f8c8dc;
+    --rose: #f472b6;
+    --berry: #9d174d;
+    --cream: #fff7f3;
+    --glass: rgba(255, 255, 255, 0.55);
+    --border-soft: rgba(255, 255, 255, 0.35);
+    --shadow-dreamy: 0 25px 60px rgba(157, 23, 77, 0.25);
+}
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Playfair Display", "Poppins", serif;
+}
+
+/* Background */
+body {
+    background:
+        radial-gradient(circle at top left, #fde2f3, transparent 60%),
+        radial-gradient(circle at bottom right, #fbcfe8, transparent 55%),
+        var(--cream);
+    color: var(--berry);
+}
+
+/* Header (editorial hero) */
+header {
+    padding: 70px 20px 55px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 3rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    background: linear-gradient(90deg, #9d174d, #f472b6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Nav (floating pills) */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 50px;
+}
+
+nav a {
+    background: var(--glass);
+    backdrop-filter: blur(14px);
+    border: 1px solid var(--border-soft);
+    padding: 12px 28px;
+    border-radius: 999px;
+    text-decoration: none;
+    color: var(--berry);
+    font-weight: 500;
+    box-shadow: var(--shadow-dreamy);
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    transform: translateY(-4px);
+    background: linear-gradient(135deg, #f472b6, #f8c8dc);
+    color: #fff;
+}
+
+/* Main (Pinterest masonry feel) */
+main {
+    max-width: 1200px;
+    margin: 0 auto 80px;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 40px;
+}
+
+/* Cards */
+section {
+    background: linear-gradient(180deg, #ffffff, #fff1f8);
+    border-radius: 32px;
+    padding: 36px;
+    box-shadow: var(--shadow-dreamy);
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.4s ease;
+}
+
+/* Soft glow accent */
+section::before {
+    content: "";
+    position: absolute;
+    inset: -40%;
+    background: radial-gradient(circle, rgba(244,114,182,0.25), transparent 60%);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+section:hover::before {
+    opacity: 1;
+}
+
+section:hover {
+    transform: translateY(-10px) rotate(-0.3deg);
+}
+
+/* Typography */
+section h2 {
+    font-size: 1.6rem;
+    margin-bottom: 14px;
+}
+
+section p {
+    font-size: 0.95rem;
+    line-height: 1.8;
+    opacity: 0.85;
+}
+
+/* List styling */
+ul {
+    list-style: none;
+    margin-top: 18px;
+}
+
+ul li {
+    margin-bottom: 10px;
+    padding-left: 26px;
+    position: relative;
+}
+
+ul li::before {
+    content: "✿";
+    position: absolute;
+    left: 0;
+    color: var(--rose);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 24px;
+    font-size: 0.85rem;
+    opacity: 0.7;
+}

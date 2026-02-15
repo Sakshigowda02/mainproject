@@ -1,0 +1,75 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #fff1f7;
+    color: #5a1f3d;
+}
+
+/* Header */
+.header {
+    text-align: center;
+    padding: 20px;
+    background: #ffb6c1;
+}
+
+/* Hero */
+.hero {
+    display: flex;
+    align-items: center;
+    padding: 30px;
+    gap: 20px;
+}
+
+.hero img {
+    width: 45%;
+    border-radius: 20px;
+}
+
+.hero-text h2 {
+    font-size: 32px;
+}
+
+/* Features */
+.features {
+    text-align: center;
+    padding: 40px;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 20px;
+    padding: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 15px;
+    height: 150px;
+    object-fit: cover;
+}
+
+/* Info */
+.info {
+    padding: 40px;
+    background: #ffe4ec;
+    text-align: center;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 15px;
+    background: #ffb6c1;
+}

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update College Details</title>
+</head>
+<body>
+    <h1>Update College Details</h1>
+    <form method="post">
+        {% csrf_token %}
+        name: <input type="text" id="name" name="name" value="{{ college.name }}"><br><br>
+        code: <input type="text" id="code" name="code" value="{{ college.code }}"><br><br>
+        city: <input type="text" id="city" name="city" value="{{ college.city }}"><br><br>
+        state: <input type="text" id="state" name="state" value="{{ college.state }}"><br><br>
+        phone: <input type="tel" id="phone" name="phone" value="{{ college.phone }}"><br><br>
+        email: <input type="email" id="email" name="email" value="{{ college.email }}"><br><br>
+        <input type="submit" value="Update College">
+    </form>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Details</title>
+</head>
+<body>
+    <h1>College Details</h1>
+    <p><a href="{% url 'register_college' %}">Register College</a> | <a href="{% url 'college_index' %}">Back to College</a></p>
+    <table border="1">
+        <tr>
+            <th>Name</th>
+            <th>Code</th>
+            <th>City</th>
+            <th>State</th>
+            <th>Phone</th>
+            <th>Email</th>
+            <th>Update</th>
+            <th>Delete</th>
+        </tr>
+        {% for college in colleges %}
+        <tr>
+            <td>{{ college.name }}</td>
+            <td>{{ college.code }}</td>
+            <td>{{ college.city }}</td>
+            <td>{{ college.state }}</td>
+            <td>{{ college.phone }}</td>
+            <td>{{ college.email }}</td>
+            <td><a href="{% url 'update_college' college.id %}">Update</a></td>
+            <td><a href="{% url 'delete_college' college.id %}">Delete</a></td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>

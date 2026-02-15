@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Student Details</title>
+</head>     
+<body>
+    <h1>Update Student Details</h1>
+    <form method="post">
+        {% csrf_token %}
+        name: <input type="text" id="name" name="name" value="{{ student.name }}"><br><br>
+        usn: <input type="text" id="usn" name="usn" value="{{ student.usn }}"><br><br>
+        email: <input type="email" id="email" name="email" value="{{ student.email }}"><br><br>
+        phone: <input type="text" id="phone" name="phone" value="{{ student.phone }}"><br><br>
+        college: <input type="text" id="college" name="college" value="{{ student.college }}"><br><br>
+        degree: <input type="text" id="degree" name="degree" value="{{ student.degree }}"><br><br>
+        semester: <input type="number" id="semester" name="semester" value="{{ student.semester }}"><br><br>
+        branch: <input type="text" id="branch" name="branch" value="{{ student.branch }}"><br><br>
+        <input type="submit" value="Update">
+    </form>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About</title>
+    <style>
+        body { font-family:Poppins; background:#ffe4f1; color:#5a1f3d; margin:0; }
+        header, nav { text-align:center; padding:30px; }
+        nav a { margin:10px; padding:10px 22px; background:white; border-radius:25px; text-decoration:none; color:#ff4da6; }
+        section { background:white; max-width:800px; margin:40px auto; padding:30px; border-radius:30px; }
+    </style>
+</head>
+<body>
+
+<header><h1>About Me</h1></header>
+
+<nav>
+    
+    <a href="{% url 'home' %}"target="_blank">Home</a>
+    <a href="{% url 'about' %}"target="_blank">About</a>
+    <a href="{% url 'mood' %}"target="_blank">Moodboard</a>
+    <a href="{% url 'blog' %}"target="_blank">Blog</a>
+    <a href="{% url 'contact' %}"target="_blank">Contact</a>
+</nav>
+
+<section>
+    <p>
+        I’m a Pinterest girly who loves soft colors, clean UI,
+        aesthetic layouts, and calm digital experiences 💕
+    </p>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Moodboard</title>
+    <style>
+        body { font-family:Poppins; background:#fff7fb; color:#5a1f3d; }
+        nav { text-align:center; margin-top:30px; }
+        nav a { margin:10px; padding:10px 22px; background:white; border-radius:25px; text-decoration:none; color:#ff4da6; }
+        section { background:white; max-width:800px; margin:40px auto; padding:30px; border-radius:30px; }
+    </style>
+</head>
+<body>
+
+<nav>
+    
+    <a href="{% url 'home' %}"target="_blank">Home</a>
+    <a href="{% url 'about' %}"target="_blank">About</a>
+    <a href="{% url 'mood' %}"target="_blank">Moodboard</a>
+    <a href="{% url 'blog' %}"target="_blank">Blog</a>
+    <a href="{% url 'contact' %}"target="_blank">Contact</a>
+</nav>
+
+<section>
+    <h2>Moodboard</h2>
+    <ul>
+        <li>Blush & nude palettes</li>
+        <li>Editorial typography</li>
+        <li>Soft shadows</li>
+        <li>Pinterest aesthetics</li>
+    </ul>
+</section>
+
+</body>
+</html>
